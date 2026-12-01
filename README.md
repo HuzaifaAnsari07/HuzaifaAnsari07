@@ -3,13 +3,13 @@
 <h3 align="center">💻 Computer Engineering Student | Full-Stack Developer | AI/ML Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full+Stack+Developer;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Innovating;Always+Curious%2C+Always+Creating" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full+Stack+Developer;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Innovating;Always+Curious%2C+Always+Creating" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/HuzaifaAnsari07?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=yellow" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/HuzaifaAnsari07?label=Followers&style=for-the-badge&color=blue"/>
+  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=yellow"/>
 </p>
 
 ---
@@ -42,7 +42,7 @@ interests:
 fun_fact: "I love turning complex ideas into practical solutions!"
 ```
 
-- 🔭 Currently working on **[Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)**
+- 🔭 Currently working on [Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)
 - 🌱 Exploring **AI/ML, Full-Stack Development and Digital Marketing**
 - 👯 Open to collaborating on innovative projects.
 - 💬 Ask me about **Web Development, Python, AI/ML and Technology.**
@@ -60,30 +60,25 @@ fun_fact: "I love turning complex ideas into practical solutions!"
 
 <p align="center">
   <img width="49%" src="https://streak-stats.demolab.com?user=HuzaifaAnsari07&theme=tokyonight&hide_border=true&border_radius=10" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/wakatime?username=HuzaifaAnsari07&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HuzaifaAnsari07&theme=tokyonight&utcOffset=5.5" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/repos/HuzaifaAnsari07?style=for-the-badge&color=00F7FF&label=PUBLIC%20REPOSITORIES" />
-  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?style=for-the-badge&color=yellow&label=REPOSITORY%20STARS" />
-</p>
-
----
-
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <a href="https://github.com/HuzaifaAnsari07">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=HuzaifaAnsari07&bg_color=1a1b27&color=70a5fd&line=00F7FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-  </a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHuzaifaAnsari07&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=00F7FF"/>
+  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?style=for-the-badge&label=TOTAL%20STARS&color=yellow"/>
+  <img src="https://img.shields.io/github/followers/HuzaifaAnsari07?style=for-the-badge&label=FOLLOWERS&color=blue"/>
 </p>
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+## 🐍 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
 </p>
 
 ---
@@ -98,16 +93,14 @@ fun_fact: "I love turning complex ideas into practical solutions!"
 
 ## 🌟 Featured Projects
 
-### 🚢 Marine CoC
-<a href="https://github.com/HuzaifaAnsari07/Marine-CoC">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuzaifaAnsari07&repo=Marine-CoC&theme=tokyonight&hide_border=true" width="49%" alt="Marine CoC"/>
-</a>
+<p align="center">
+  <a href="https://github.com/HuzaifaAnsari07/Marine-CoC">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuzaifaAnsari07&repo=Marine-CoC&theme=tokyonight&hide_border=true" width="49%" alt="Marine CoC"/>
+  </a>
+</p>
 
-> A project currently under development. Explore the repository to discover its implementation and features.
+### 💡 What I'm Building
 
-### 💡 More Projects Coming Soon!
-
-I'm continuously working on projects involving:
 - 🤖 Artificial Intelligence & Machine Learning
 - 🌐 Full-Stack Web Applications
 - 📊 Data Science & Analytics
@@ -119,27 +112,27 @@ I'm continuously working on projects involving:
 
 ### Programming Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,dart" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,dart"/>
 </p>
 
 ### Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter"/>
 </p>
 
 ### Backend & Database
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,postgresql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,postgresql"/>
 </p>
 
 ### AI / ML & Data Science
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn"/>
 </p>
 
 ### Tools & Platforms
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,blender,arduino,vscode,gcp" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,blender,arduino,vscode,gcp"/>
 </p>
 
 ---
@@ -148,19 +141,19 @@ I'm continuously working on projects involving:
 
 <p align="center">
   <a href="https://linkedin.com/in/ansari-huzaifa-a7a00b33a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:ansarihuzaifa899@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/HuzaifaAnsari07">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<h3 align="center">⚡ "Code. Create. Innovate. Repeat."</h3>
+<h3 align="center">⚡ Code. Create. Innovate. Repeat.</h3>
 
 <p align="center">
   <i>Thanks for visiting my profile! Let's build something extraordinary together. 🚀</i>
