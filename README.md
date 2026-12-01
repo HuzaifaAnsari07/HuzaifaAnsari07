@@ -1,24 +1,167 @@
-<h1 align="center">Hi 👋, I'm Huzaifa Ansari</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+ <h1 align="center">👋 Hey, I'm Huzaifa Ansari</h1>
 
-- 🔭 I’m currently working on [Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)
+<h3 align="center">💻 Computer Engineering Student | Full-Stack Developer | AI/ML Enthusiast</h3>
 
-- 🌱 I’m currently learning **Content Creating and Digital Maketing**
-
-- 👯 I’m looking to collaborate on [Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)
-
-- 🤝 I’m looking for help with [Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)
-
-- 💬 Ask me about **Full Stack Developer and AIML Student**
-
-- 📫 How to reach me **ansarihuzaifa899@gmail.com**
-
-- ⚡ Fun fact **I'm A Public Speaker**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ansari-huzaifa-a7a00b33a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ansari-huzaifa-a7a00b33a" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full+Stack+Developer;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Innovating;Always+Curious%2C+Always+Creating" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/HuzaifaAnsari07?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=yellow" alt="Stars"/>
+</p>
+
+---
+
+## 🚀 About Me
+
+```yaml
+name: Huzaifa Ansari
+location: India 🇮🇳
+education: Computer Engineering (CSE-AIML)
+role: Developer | Student | Public Speaker
+
+currently_working_on:
+  - Marine CoC
+  - Innovative Full-Stack Projects
+  - AI/ML Based Solutions
+
+currently_exploring:
+  - Artificial Intelligence & Machine Learning
+  - Full Stack Development
+  - Digital Marketing & Content Creation
+  - Data Science
+
+interests:
+  - Building Real-World Solutions
+  - Problem Solving
+  - Technology & Innovation
+  - Public Speaking
+
+fun_fact: "I love turning complex ideas into practical solutions!"
+```
+
+- 🔭 Currently working on **[Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)**
+- 🌱 Exploring **AI/ML, Full-Stack Development and Digital Marketing**
+- 👯 Open to collaborating on innovative projects.
+- 💬 Ask me about **Web Development, Python, AI/ML and Technology.**
+- 📫 Reach me at **ansarihuzaifa899@gmail.com**
+- ⚡ Fun fact: **I'm a Public Speaker!**
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HuzaifaAnsari07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuzaifaAnsari07&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://streak-stats.demolab.com?user=HuzaifaAnsari07&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/wakatime?username=HuzaifaAnsari07&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/repos/HuzaifaAnsari07?style=for-the-badge&color=00F7FF&label=PUBLIC%20REPOSITORIES" />
+  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?style=for-the-badge&color=yellow&label=REPOSITORY%20STARS" />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/HuzaifaAnsari07">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=HuzaifaAnsari07&bg_color=1a1b27&color=70a5fd&line=00F7FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+  </a>
+</p>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=HuzaifaAnsari07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies"/>
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+### 🚢 Marine CoC
+<a href="https://github.com/HuzaifaAnsari07/Marine-CoC">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuzaifaAnsari07&repo=Marine-CoC&theme=tokyonight&hide_border=true" width="49%" alt="Marine CoC"/>
+</a>
+
+> A project currently under development. Explore the repository to discover its implementation and features.
+
+### 💡 More Projects Coming Soon!
+
+I'm continuously working on projects involving:
+- 🤖 Artificial Intelligence & Machine Learning
+- 🌐 Full-Stack Web Applications
+- 📊 Data Science & Analytics
+- 🚀 Innovative Real-World Solutions
+
+---
+
+## 🛠️ Languages, Frameworks & Tools
+
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,dart" />
+</p>
+
+### Frontend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter" />
+</p>
+
+### Backend & Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,postgresql" />
+</p>
+
+### AI / ML & Data Science
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
+</p>
+
+### Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,blender,arduino,vscode,gcp" />
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+<p align="center">
+  <a href="https://linkedin.com/in/ansari-huzaifa-a7a00b33a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ansarihuzaifa899@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/HuzaifaAnsari07">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">⚡ "Code. Create. Innovate. Repeat."</h3>
+
+<p align="center">
+  <i>Thanks for visiting my profile! Let's build something extraordinary together. 🚀</i>
+</p>
