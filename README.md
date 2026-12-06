@@ -4,12 +4,12 @@
 
 I'm a 3rd-year Computer Engineering student specializing in **Artificial Intelligence & Machine Learning** at Anjuman-I-Islam's Kalsekar Technical Campus, University of Mumbai.
 
-I'm passionate about building innovative digital solutions, exploring emerging technologies, and turning creative ideas into real-world applications. I enjoy working across **Full-Stack Development, Artificial Intelligence, Machine Learning, and Data Science**.
+I'm passionate about building innovative digital solutions, exploring emerging technologies, and transforming creative ideas into real-world applications. My interests include **Full-Stack Development, Artificial Intelligence, Machine Learning, Data Science, and Software Engineering**.
 
-- 🔭 **Currently Working On:** AI/ML, Full-Stack Development & innovative software projects.
-- 🤝 **Looking to Collaborate On:** AI/ML, Web Development & Open-Source Projects.
-- 🌱 **Currently Learning:** Data Science, Machine Learning, DSA & Advanced Development.
-- 💬 **Ask Me About:** Python, React, Web Development & AI/ML.
+- 🔭 **Currently Working On:** AI/ML and Full-Stack Development projects.
+- 🤝 **Looking to Collaborate On:** AI/ML, Web Development and Open-Source projects.
+- 🌱 **Currently Learning:** Data Science, Machine Learning, DSA and Advanced Development.
+- 💬 **Ask Me About:** Python, React, Web Development and AI/ML.
 - 🎯 **Goal:** To become a skilled Software Development Engineer and build impactful technology.
 - ⚡ **Fun Fact:** I love transforming creative ideas into meaningful tech solutions!
 
@@ -92,23 +92,21 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HuzaifaAnsari07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![Profile Details](./profile-summary-card-output/github_dark/0-profile-details.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HuzaifaAnsari07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![Repositories Per Language](./profile-summary-card-output/github_dark/1-repos-per-language.svg)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=HuzaifaAnsari07&theme=tokyonight&hide_border=true)
+![Most Used Languages](./profile-summary-card-output/github_dark/2-most-commit-language.svg)
 
----
+![GitHub Statistics](./profile-summary-card-output/github_dark/3-stats.svg)
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=HuzaifaAnsari07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7)
+![Productive Time](./profile-summary-card-output/github_dark/4-productive-time.svg)
 
 ---
 
 ## 🐍 Contribution Snake
 
-![Contribution Snake](https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
@@ -118,18 +116,12 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 
 ---
 
-## 📈 Top Contributed Repositories
+<div align="center">
 
-![Top Contributed Repositories](https://github-contributor-stats.vercel.app/api?username=HuzaifaAnsari07&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+### 💙 Thanks for visiting my profile!
 
----
+*Let's connect, collaborate, and build something amazing together.*
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views" />
-</p>
+![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-6366F1?style=for-the-badge)
 
-<h3 align="center">💙 Thanks for visiting my profile!</h3>
-
-<p align="center">
-  <i>Let's connect, collaborate, and build something amazing together.</i>
-</p>
+</div>
