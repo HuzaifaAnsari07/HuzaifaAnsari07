@@ -90,38 +90,53 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 
 ---
 
+
+---
+
 ## 📊 GitHub Analytics
 
-![Profile Details](./profile-summary-card-output/github_dark/0-profile-details.svg)
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
+</p>
 
-![Repositories Per Language](./profile-summary-card-output/github_dark/1-repos-per-language.svg)
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories Per Language" />
+  <img width="49%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Used Languages" />
+</p>
 
-![Most Used Languages](./profile-summary-card-output/github_dark/2-most-commit-language.svg)
-
-![GitHub Statistics](./profile-summary-card-output/github_dark/3-stats.svg)
-
-![Productive Time](./profile-summary-card-output/github_dark/4-productive-time.svg)
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
+  <img width="49%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
+</p>
 
 ---
 
 ## 🐍 Contribution Snake
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg)
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
 
 ---
 
 ## ✍️ Random Developer Quote
 
-![Developer Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
+</p>
 
 ---
 
-<div align="center">
+## 👀 Profile Visitors
 
-### 💙 Thanks for visiting my profile!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 
-*Let's connect, collaborate, and build something amazing together.*
+---
 
-![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-6366F1?style=for-the-badge)
+<h3 align="center">💙 Thanks for visiting my profile!</h3>
 
-</div>
+<p align="center">
+  <i>Let's connect, collaborate, and build something amazing together.</i>
+</p>
