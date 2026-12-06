@@ -94,38 +94,41 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 ---
 
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-  <!-- Profile Summary -->
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HuzaifaAnsari07&theme=radical" alt="Profile Details" />
-
-  <br/>
-
-  <!-- Language Statistics -->
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HuzaifaAnsari07&theme=radical" alt="Repositories Per Language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HuzaifaAnsari07&theme=radical" alt="Most Used Languages" />
-
-  <br/>
-
-  <!-- GitHub Statistics -->
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HuzaifaAnsari07&theme=radical" alt="GitHub Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HuzaifaAnsari07&theme=radical&utcOffset=5.5" alt="Productive Time" />
+  <!-- Profile Overview -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HuzaifaAnsari07&theme=radical" width="700" alt="Profile Details" />
 
   <br/><br/>
 
-  <!-- GitHub Readme Stats -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HuzaifaAnsari07&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
+  <!-- Language Statistics -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HuzaifaAnsari07&theme=radical" width="340" alt="Repositories Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HuzaifaAnsari07&theme=radical" width="340" alt="Most Used Languages" />
 
-  <img width="49%" src="https://streak-stats.demolab.com/?user=HuzaifaAnsari07&theme=radical&hide_border=false" alt="GitHub Streak" />
+  <br/><br/>
+
+  <!-- Contribution Statistics -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HuzaifaAnsari07&theme=radical" width="340" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HuzaifaAnsari07&theme=radical&utcOffset=5.5" width="340" alt="Productive Time" />
+
+  <br/><br/>
+
+  <!-- GitHub Stats Card -->
+  <img src="https://github-stats-extended.vercel.app/api?username=HuzaifaAnsari07&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" width="340" alt="GitHub Statistics" />
+
+  <!-- GitHub Streak -->
+  <img src="https://streak-stats.demolab.com/?user=HuzaifaAnsari07&theme=radical&hide_border=true" width="340" alt="GitHub Streak" />
 
   <br/><br/>
 
   <!-- Top Languages -->
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuzaifaAnsari07&theme=radical&hide_border=false&layout=compact&langs_count=8" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HuzaifaAnsari07&theme=radical&hide_border=true&layout=compact&langs_count=8" width="340" alt="Top Languages" />
 
 </div>
+
 
 ---
 
