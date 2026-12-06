@@ -110,11 +110,7 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 
   <br/><br/>
 
-  <!-- Contribution Statistics -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HuzaifaAnsari07&theme=radical" width="340" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HuzaifaAnsari07&theme=radical&utcOffset=5.5" width="340" alt="Productive Time" />
 
-  <br/><br/>
 
   <!-- GitHub Stats Card -->
   <img src="https://github-stats-extended.vercel.app/api?username=HuzaifaAnsari07&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" width="340" alt="GitHub Statistics" />
