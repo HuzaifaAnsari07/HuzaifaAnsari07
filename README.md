@@ -113,9 +113,11 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 
 ## 🐍 Contribution Snake
 
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ---
 
