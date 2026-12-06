@@ -1,160 +1,24 @@
- <h1 align="center">👋 Hey, I'm Huzaifa Ansari</h1>
 
-<h3 align="center">💻 Computer Engineering Student | Full-Stack Developer | AI/ML Enthusiast</h3>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ansari_huzaifa_1509/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ansari-huzaifa-a7a00b33a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ansarihuzaifa899@gmail.com) 
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full+Stack+Developer;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Innovating;Always+Curious%2C+Always+Creating" alt="Typing SVG"/>
-</p>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=HuzaifaAnsari07&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=HuzaifaAnsari07&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=HuzaifaAnsari07&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/HuzaifaAnsari07?label=Followers&style=for-the-badge&color=blue"/>
-  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=yellow"/>
-</p>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=HuzaifaAnsari07&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
----
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-## 🚀 About Me
-
-```yaml
-name: Huzaifa Ansari
-location: India 🇮🇳
-education: Computer Engineering (CSE-AIML)
-role: Developer | Student | Public Speaker
-
-currently_working_on:
-  - Marine CoC
-  - Innovative Full-Stack Projects
-  - AI/ML Based Solutions
-
-currently_exploring:
-  - Artificial Intelligence & Machine Learning
-  - Full Stack Development
-  - Digital Marketing & Content Creation
-  - Data Science
-
-interests:
-  - Building Real-World Solutions
-  - Problem Solving
-  - Technology & Innovation
-  - Public Speaking
-
-fun_fact: "I love turning complex ideas into practical solutions!"
-```
-
-- 🔭 Currently working on [Marine CoC](https://github.com/HuzaifaAnsari07/Marine-CoC)
-- 🌱 Exploring **AI/ML, Full-Stack Development and Digital Marketing**
-- 👯 Open to collaborating on innovative projects.
-- 💬 Ask me about **Web Development, Python, AI/ML and Technology.**
-- 📫 Reach me at **ansarihuzaifa899@gmail.com**
-- ⚡ Fun fact: **I'm a Public Speaker!**
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=HuzaifaAnsari07&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=HuzaifaAnsari07&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HuzaifaAnsari07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuzaifaAnsari07&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=HuzaifaAnsari07&theme=tokyonight&hide_border=true&border_radius=10" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HuzaifaAnsari07&theme=tokyonight&utcOffset=5.5" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHuzaifaAnsari07&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=00F7FF"/>
-  <img src="https://img.shields.io/github/stars/HuzaifaAnsari07?style=for-the-badge&label=TOTAL%20STARS&color=yellow"/>
-  <img src="https://img.shields.io/github/followers/HuzaifaAnsari07?style=for-the-badge&label=FOLLOWERS&color=blue"/>
-</p>
-
----
-
-## 🐍 Contribution Activity Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/HuzaifaAnsari07/HuzaifaAnsari07/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-</p>
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HuzaifaAnsari07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies"/>
-</p>
-
----
-
-## 🌟 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/HuzaifaAnsari07/Marine-CoC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuzaifaAnsari07&repo=Marine-CoC&theme=tokyonight&hide_border=true" width="49%" alt="Marine CoC"/>
-  </a>
-</p>
-
-### 💡 What I'm Building
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 🌐 Full-Stack Web Applications
-- 📊 Data Science & Analytics
-- 🚀 Innovative Real-World Solutions
-
----
-
-## 🛠️ Languages, Frameworks & Tools
-
-### Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,dart"/>
-</p>
-
-### Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter"/>
-</p>
-
-### Backend & Database
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,postgresql"/>
-</p>
-
-### AI / ML & Data Science
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn"/>
-</p>
-
-### Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,blender,arduino,vscode,gcp"/>
-</p>
-
----
-
-## 🤝 Let's Connect!
-
-<p align="center">
-  <a href="https://linkedin.com/in/ansari-huzaifa-a7a00b33a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:ansarihuzaifa899@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/HuzaifaAnsari07">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<h3 align="center">⚡ Code. Create. Innovate. Repeat.</h3>
-
-<p align="center">
-  <i>Thanks for visiting my profile! Let's build something extraordinary together. 🚀</i>
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
