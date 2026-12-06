@@ -150,8 +150,6 @@ I'm passionate about building innovative digital solutions, exploring emerging t
 
 ---
 
-## 👀 Profile Visitors
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HuzaifaAnsari07&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
